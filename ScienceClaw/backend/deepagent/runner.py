@@ -670,6 +670,11 @@ async def _arun_deep_agent_stream(
                             if _clean:
                                 final_content = _clean
 
+        except ValueError as ve:
+            if "No generations found in stream" in str(ve):
+                logger.warning("[DeepAgent] LLM returned empty stream, continuing with partial results")
+            else:
+                raise
         except (asyncio.TimeoutError, TimeoutError):
             _stream_ok = False
             logger.warning(f"[DeepAgent] Stream timed out after {STREAM_TIMEOUT}s")
@@ -769,7 +774,7 @@ async def _arun_deep_agent_stream(
         elif "APIConnectionError" in err_type:
             user_msg = "无法连接到 AI 服务，请稍后重试。(Cannot reach AI service, please retry later.)"
         elif "RateLimitError" in err_type or "rate_limit" in err_lower:
-            user_msg = "请求过于频繁，请稍后重试。(Rate limited, please retry later.)"
+            user_msg = "Token 使用已达到限额，请稍后重试。(Token usage limit reached, please retry later.)"
         elif "AuthenticationError" in err_type:
             user_msg = "API 密钥无效，请检查配置。(Invalid API key, please check configuration.)"
         else:
