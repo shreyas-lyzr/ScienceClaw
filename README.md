@@ -66,11 +66,11 @@ No tedious configuration needed. ScienceClaw ships with curated tools and skill 
 
 ---
 
-<a id="news"></a>
 
-## 📢 News
-
-- **[2026-03-13]** ScienceClaw v0.0.1 is officially released! Visit our website: [scienceclaw.taichuai.cn](https://scienceclaw.taichuai.cn/)
+Welcome to try our official cloud version: [scienceclaw.zidongtaichu.com](https://scienceclaw.zidongtaichu.com/)
+- 🎁 **Sign-up Bonus**: New users get ¥50 in trial credits upon registration
+- 🎁 **Referral Rewards**: Both the inviter and the invitee receive ¥20 in trial credits — the more you invite, the more you earn
+- 🎁 **Education Email Bonus**: Verify with a `.edu` or `.edu.cn` email and get an extra ¥50 in trial credits
 
 ---
 

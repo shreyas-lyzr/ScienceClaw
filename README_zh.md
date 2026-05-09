@@ -68,9 +68,10 @@ Agent 工作流的每一步都**清晰可见、全程可追溯**——从网页�
 
 <a id="news"></a>
 
-## 📢 动态
-
-- **[2026-03-13]** ScienceClaw v0.0.1 正式发布！欢迎访问我们的官网：[scienceclaw.taichuai.cn](https://scienceclaw.taichuai.cn/)
+欢迎访问我们的云端官方体验地址：[scienceclaw.zidongtaichu.com](https://scienceclaw.zidongtaichu.com/)
+- 🎁注册有礼：新注册用户赠送50元体验金
+- 🎁邀请有礼：邀请人和被邀请人各得20元体验金，邀请越多奖励越多
+- 🎁教育邮箱认证有礼： .edu .edu.cn后缀邮箱认证，赠送50元体验金
 
 ---
 
