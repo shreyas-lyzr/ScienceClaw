@@ -1,0 +1,42 @@
+spec_version: "0.1.0"
+name: scienceclaw
+version: 1.0.0
+description: >
+  ScienceClaw is a self-hosted, privacy-first personal research assistant powered
+  by LangChain DeepAgents. It integrates 1,900+ scientific tools spanning drug
+  discovery, astronomy, earth science, chemistry, biodiversity, social science,
+  and academic literature. It performs multi-source deep research — combining
+  arXiv paper retrieval, ToolUniverse structured databases (UniProt, OpenTargets,
+  PubMed, FAERS, PDB, and hundreds more), and web search — then synthesises
+  results into professional PDF/DOCX research reports. Runs entirely inside Docker
+  for full isolation; every reasoning step and tool invocation is visible and
+  traceable.
+author: AgentTeam-TaichuAI
+license: MIT
+
+model:
+  preferred: deepseek:deepseek-chat
+  constraints:
+    max_tokens: 100000
+
+skills:
+  - deep-research
+  - brainstorming
+  - copywriting
+  - read-github
+  - weather
+  - writing-plans
+
+runtime:
+  max_turns: 50
+  timeout: 1800
+
+compliance:
+  risk_tier: standard
+  supervision:
+    human_in_the_loop: none
+    kill_switch: true
+  recordkeeping:
+    audit_logging: true
+  data_governance:
+    pii_handling: redact
